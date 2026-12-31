@@ -5,16 +5,24 @@ import { FaGithub, FaLinkedin, FaArrowUpRightFromSquare } from "react-icons/fa6"
 
 const capabilities = [
   {
-    title: "Frontend engineering",
-    detail: "React · TypeScript · Microfrontends · Design systems · Component libraries · React Native",
+    title: "Frontend Development",
+    detail:
+      "React.js · TypeScript · JavaScript (ES6+) · React Native · Vue.js · Angular · Redux · HTML5 · CSS3 · Responsive Web Design · Microfrontend Architecture",
   },
   {
-    title: "Full-stack development",
-    detail: "Node.js · Express.js · NestJS · REST APIs · MongoDB · Service integration",
+    title: "Backend Development",
+    detail:
+      "Node.js · NestJS · Express.js · REST APIs · Microservices Architecture",
   },
   {
-    title: "AI engineering",
-    detail: "AI-powered development workflows · Agent harness design · Automated review and maintenance · Developer tooling",
+    title: "Cloud & CI/CD",
+    detail:
+      "Microsoft Azure · Docker · Kubernetes · GitHub Actions · CI/CD Workflows",
+  },
+  {
+    title: "Tools & Collaboration",
+    detail:
+      "Git · GitHub · Figma · Jira · Confluence · Agile/Scrum",
   },
 ];
 
@@ -29,22 +37,25 @@ export default function TheEngineer() {
           transition={{ duration: 0.7, ease: "easeOut" }}
         >
           <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-accent)]">
-            The Engineer
+            Professional Profile
           </p>
 
           <h2 className="mb-6 text-4xl font-black leading-tight text-[var(--color-text)] md:text-5xl">
-            I build software.
+            End-to-end delivery.
             <br />
-            I care what it makes possible.
+            Scalable engineering.
           </h2>
 
           <p className="mb-10 max-w-lg text-base leading-relaxed text-[var(--color-text-secondary)] md:text-lg">
-            I build enterprise fintech and e-commerce applications, with 9+ years of experience spanning frontend engineering and full-stack delivery. I specialize in React, TypeScript, frontend architecture, and component systems, with hands-on Node.js backend experience. I also build AI-powered engineering tools that improve development workflows, testing, code review, and knowledge sharing.
+            Full Stack Engineer with 9+ years of experience, specializing in
+            end-to-end delivery, scalable architecture, and AI-assisted
+            engineering. My experience spans frontend and backend development,
+            cloud and CI/CD workflows, and cross-functional collaboration.
           </p>
 
           <div className="mb-4">
             <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-text-muted)]">
-              What I work with
+              Technical Skills
             </h3>
           </div>
 
@@ -63,13 +74,19 @@ export default function TheEngineer() {
 
           <div className="mt-9 rounded-2xl border border-[var(--color-border)] p-5 md:p-6">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-accent)]">
-              Open-source project
+              Personal Project
             </p>
             <h3 className="mb-2 text-lg font-semibold text-[var(--color-text)]">
               PawHaven
             </h3>
             <p className="mb-4 text-sm leading-relaxed text-[var(--color-text-secondary)]">
-              An open-source animal rescue platform I am building end to end, combining product design, modular full-stack architecture, reusable components, and an AI-powered engineering harness for development workflows, testing, and code review.
+              Open-source animal rescue platform for rescue management,
+              adoption, and community engagement. Built from scratch with 7
+              core modules, 3 independently deployable backend services, and
+              automated CI/CD pipelines across Cloudflare and Vercel. The
+              project also uses an end-to-end AI-assisted engineering workflow
+              with OpenCode, from requirements analysis to architecture
+              validation.
             </p>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
               <a
