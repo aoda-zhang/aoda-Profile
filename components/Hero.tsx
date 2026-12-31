@@ -59,9 +59,8 @@ export default function Hero() {
           custom={0.18}
           className="mt-8 text-base md:text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-lg"
         >
-          Full Stack Engineer with 9+ years of experience, specializing in
-          end-to-end delivery, scalable architecture, and AI-assisted engineering.
-          Currently based in Chengdu, China. Founder of{" "}
+          9+ years building products with React, Node.js & TypeScript.
+          Currently based in Berlin. Founder of{" "}
           <a
             href="https://pawhaven.work"
             target="_blank"
