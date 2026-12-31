@@ -22,12 +22,10 @@ const fadeUp = {
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col justify-center overflow-hidden">
-      {/* Background glows */}
       <div className="glow w-[500px] h-[500px] bg-amber-500 -top-40 -right-40 absolute" />
       <div className="glow w-[400px] h-[400px] bg-blue-600 bottom-20 -left-32 absolute" style={{ opacity: 0.06 }} />
 
       <div className="max-w-3xl mx-auto px-6 w-full relative z-10 pb-24">
-        {/* Label */}
         <motion.p
           variants={fadeUp}
           initial="hidden"
@@ -35,10 +33,9 @@ export default function Hero() {
           custom={0}
           className="text-[var(--color-accent)] text-sm font-semibold tracking-widest uppercase mb-6"
         >
-          Full-Stack Developer
+          Full Stack Engineer
         </motion.p>
 
-        {/* Name */}
         <motion.h1
           variants={fadeUp}
           initial="hidden"
@@ -51,7 +48,6 @@ export default function Hero() {
           <span className="text-[var(--color-text-muted)]">Zhang.</span>
         </motion.h1>
 
-        {/* Bio */}
         <motion.p
           variants={fadeUp}
           initial="hidden"
@@ -59,8 +55,9 @@ export default function Hero() {
           custom={0.18}
           className="mt-8 text-base md:text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-lg"
         >
-          9+ years building products with React, Node.js & TypeScript.
-          Currently based in Berlin. Founder of{" "}
+          Full Stack Engineer with 9+ years of experience, specializing in
+          end-to-end delivery, scalable architecture, and AI-assisted engineering.
+          Building{" "}
           <a
             href="https://pawhaven.work"
             target="_blank"
@@ -69,10 +66,9 @@ export default function Hero() {
           >
             PawHaven
           </a>
-          .
+          , an open-source animal rescue platform.
         </motion.p>
 
-        {/* CTAs */}
         <motion.div
           variants={fadeUp}
           initial="hidden"
@@ -85,13 +81,6 @@ export default function Hero() {
             Say Hello
           </a>
           <a
-            href="/aoda-zhang.pdf"
-            download="Aoda-Zhang-Full-stack-Software-Engineer.pdf"
-            className="btn btn-ghost"
-          >
-            Resume
-          </a>
-          <a
             href="https://github.com/aoda-zhang"
             target="_blank"
             rel="noopener noreferrer"
@@ -102,7 +91,6 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        {/* Social row */}
         <motion.div
           variants={fadeUp}
           initial="hidden"
@@ -125,7 +113,6 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Scroll hint */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
