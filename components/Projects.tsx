@@ -7,8 +7,21 @@ const projects = [
   {
     title: "PawHaven",
     description:
-      "An open-source animal rescue platform in active development, built end to end with a modular full-stack architecture. The project brings together product design, reusable components, and an AI-powered engineering harness for development workflows, testing, and code review.",
-    tech: ["React", "TypeScript", "Node.js", "NestJS", "MongoDB", "pnpm"],
+      "An open-source animal rescue platform for rescue management, adoption, and community engagement. Built from scratch with 7 core modules, 3 independently deployable backend services, and automated CI/CD pipelines across Cloudflare and Vercel. The project uses an end-to-end AI-assisted engineering workflow with OpenCode, from requirements analysis to architecture validation.",
+    tech: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "NestJS",
+      "Microservices",
+      "REST APIs",
+      "MongoDB",
+      "Tailwind CSS",
+      "Cloudflare Workers",
+      "Vercel",
+      "GitHub Actions",
+      "OpenCode",
+    ],
     github: "https://github.com/aoda-zhang/PawHaven-FullStack-React-NodeJS",
     demo: "https://pawhaven.work",
     accent: "#f59e0b",
