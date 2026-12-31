@@ -4,16 +4,44 @@ import { motion, easeOut } from "framer-motion";
 
 const skillGroups = [
   {
-    label: "Frontend",
-    skills: ["React", "TypeScript", "JavaScript (ES6+)", "Frontend architecture", "Design systems", "Microfrontends", "Redux", "Vue"],
+    label: "Frontend Development",
+    skills: [
+      "React.js",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "React Native",
+      "Vue.js",
+      "Angular",
+      "Redux",
+      "HTML5",
+      "CSS3",
+      "Responsive Web Design",
+      "Microfrontend Architecture",
+    ],
   },
   {
-    label: "Backend",
-    skills: ["Node.js", "Express.js", "NestJS", "REST APIs", "MongoDB", "Service integration"],
+    label: "Backend Development",
+    skills: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "REST APIs",
+      "Microservices Architecture",
+    ],
   },
   {
-    label: "Mobile & Engineering Tools",
-    skills: ["React Native", "Git", "GitHub", "Figma", "Jira", "Confluence", "AI-powered development tools"],
+    label: "Cloud & CI/CD",
+    skills: [
+      "Microsoft Azure",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "CI/CD Workflows",
+    ],
+  },
+  {
+    label: "Tools & Collaboration",
+    skills: ["Git", "GitHub", "Figma", "Jira", "Confluence", "Agile/Scrum"],
   },
 ];
 
