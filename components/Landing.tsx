@@ -48,7 +48,7 @@ export default function Landing() {
           transition={{ delay: 0.7, duration: 0.8, ease: "easeOut" }}
           className="mt-5 text-2xl font-semibold leading-snug text-[var(--color-text)] sm:text-3xl md:text-4xl"
         >
-          Full-stack Software Engineer
+          Full Stack Engineer
         </motion.p>
 
         <motion.p
@@ -57,7 +57,8 @@ export default function Landing() {
           transition={{ delay: 0.9, duration: 0.8, ease: "easeOut" }}
           className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-[var(--color-text-secondary)] md:text-xl"
         >
-          9+ years building enterprise fintech and e-commerce applications, specializing in React and TypeScript with hands-on Node.js backend experience.
+          Full Stack Engineer with 9+ years of experience, specializing in
+          end-to-end delivery, scalable architecture, and AI-assisted engineering.
         </motion.p>
 
         <motion.p
@@ -66,7 +67,7 @@ export default function Landing() {
           transition={{ delay: 1.1, duration: 0.7, ease: "easeOut" }}
           className="mt-4 text-base text-[var(--color-text-muted)] md:text-lg"
         >
-          Frontend architecture · Full-stack products · AI-powered engineering tools
+          React.js · TypeScript · Node.js · Microservices · AI-assisted engineering
         </motion.p>
 
         <motion.button
