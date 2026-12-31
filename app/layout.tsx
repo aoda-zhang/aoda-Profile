@@ -2,25 +2,24 @@ import type { ReactNode } from "react";
 import "../styles/globals.css";
 
 export const metadata = {
-  title: "Aoda Zhang — Software Engineer | React, TypeScript & AI",
+  title: "Aoda Zhang — Full Stack Engineer",
   description:
-    "Aoda Zhang is a full-stack software engineer with 9+ years of experience in enterprise fintech and e-commerce, specializing in React, TypeScript, frontend architecture, Node.js, and AI-powered engineering tools.",
+    "Full Stack Engineer with 9+ years of experience, specializing in end-to-end delivery, scalable architecture, and AI-assisted engineering.",
   keywords: [
     "Aoda Zhang",
-    "Software Engineer",
-    "Frontend Engineer",
-    "Full-Stack Engineer",
-    "React",
+    "Full Stack Engineer",
+    "React.js",
     "TypeScript",
-    "Frontend Architecture",
     "Node.js",
-    "AI Engineering",
+    "NestJS",
+    "Microservices Architecture",
+    "AI-assisted Engineering",
   ],
   authors: [{ name: "Aoda Zhang", url: "https://aoda.vercel.app" }],
   openGraph: {
-    title: "Aoda Zhang — Software Engineer",
+    title: "Aoda Zhang — Full Stack Engineer",
     description:
-      "Building thoughtful software across frontend architecture, full-stack systems, and AI engineering.",
+      "9+ years of experience in end-to-end software delivery, scalable architecture, and AI-assisted engineering.",
     url: "https://aoda.vercel.app",
     siteName: "Aoda Zhang",
     type: "website",
