@@ -45,16 +45,10 @@ export default function About() {
           className="space-y-5 text-center md:text-left"
         >
           <p className="text-zinc-600 leading-relaxed">
-            I&apos;m a Full Stack Engineer with 9+ years of experience building
-            enterprise fintech and e-commerce applications. My core strengths
-            include React, TypeScript, frontend development, and hands-on Node.js
-            backend development, API design, and service integration.
+            I&apos;m a full-stack software engineer with 9+ years of experience building enterprise fintech and e-commerce applications. My core strengths are React, TypeScript, frontend architecture, and reusable component systems, complemented by hands-on Node.js backend development, API design, and service integration.
           </p>
           <p className="text-zinc-600 leading-relaxed">
-            Outside work, I build PawHaven, an open-source animal rescue platform
-            that combines product thinking, full-stack architecture, and
-            AI-assisted engineering workflows. I care about creating maintainable
-            software that solves practical problems. I spend time on{" "}
+            Outside work, I build PawHaven, an open-source animal rescue platform that combines product thinking, full-stack architecture, and AI-powered engineering workflows. I care about creating maintainable software that solves practical problems. I spend time on{" "}
             <a
               href="https://pawhaven.work"
               target="_blank"
@@ -62,8 +56,7 @@ export default function About() {
               className="text-[var(--color-primary)] font-semibold hover:underline"
             >
               PawHaven
-            </a>
-            , an open-source platform for rescuing stray animals.
+            </a>, an open-source platform for rescuing stray animals.
           </p>
 
           {/* Social links */}
