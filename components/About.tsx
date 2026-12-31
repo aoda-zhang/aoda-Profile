@@ -16,7 +16,6 @@ export default function About() {
       <h2 className="section-title text-center">About Me</h2>
 
       <div className="flex flex-col md:flex-row items-center gap-12 max-w-3xl mx-auto">
-        {/* Avatar with decoration */}
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -24,7 +23,6 @@ export default function About() {
           transition={{ duration: 0.5 }}
           className="relative flex-shrink-0"
         >
-          {/* Decorative ring */}
           <div className="absolute -inset-2 rounded-3xl bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-accent)] opacity-20 blur-md" />
           <div className="relative w-40 h-40">
             <Image
@@ -36,7 +34,6 @@ export default function About() {
           </div>
         </motion.div>
 
-        {/* Content */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -45,21 +42,18 @@ export default function About() {
           className="space-y-5 text-center md:text-left"
         >
           <p className="text-zinc-600 leading-relaxed">
-            I&apos;m a full-stack software engineer with 9+ years of experience building enterprise fintech and e-commerce applications. My core strengths are React, TypeScript, frontend architecture, and reusable component systems, complemented by hands-on Node.js backend development, API design, and service integration.
+            Full Stack Engineer with 9+ years of experience, specializing in
+            end-to-end delivery, scalable architecture, and AI-assisted
+            engineering.
           </p>
           <p className="text-zinc-600 leading-relaxed">
-            Outside work, I build PawHaven, an open-source animal rescue platform that combines product thinking, full-stack architecture, and AI-powered engineering workflows. I care about creating maintainable software that solves practical problems. I spend time on{" "}
-            <a
-              href="https://pawhaven.work"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[var(--color-primary)] font-semibold hover:underline"
-            >
-              PawHaven
-            </a>, an open-source platform for rescuing stray animals.
+            Personal project: PawHaven, an open-source animal rescue platform
+            for rescue management, adoption, and community engagement. It
+            includes 7 core modules, 3 independently deployable backend
+            services, automated CI/CD pipelines, and an AI-assisted engineering
+            workflow using OpenCode.
           </p>
 
-          {/* Social links */}
           <div className="flex items-center gap-3 pt-2 justify-center md:justify-start">
             {socials.map((s) => (
               <a
