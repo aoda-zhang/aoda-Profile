@@ -55,7 +55,7 @@ export default function Ending() {
           transition={{ delay: 0.5, duration: 0.6 }}
           className="mt-14 text-xs text-[var(--color-text-muted)]"
         >
-          © {new Date().getFullYear()} Aoda Zhang &middot; Berlin
+          © {new Date().getFullYear()} Aoda Zhang &middot; Chengdu, China
         </motion.p>
       </div>
     </footer>
