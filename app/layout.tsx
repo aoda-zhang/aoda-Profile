@@ -4,22 +4,23 @@ import "../styles/globals.css";
 export const metadata = {
   title: "Aoda Zhang — Full Stack Engineer",
   description:
-    "Full Stack Engineer with 9+ years of experience, specializing in end-to-end delivery, scalable architecture, and AI-assisted engineering.",
+    "Aoda Zhang is a full-stack software engineer with 9+ years of experience in enterprise fintech and e-commerce, specializing in React, TypeScript, frontend architecture, Node.js, and AI-powered engineering tools.",
   keywords: [
     "Aoda Zhang",
-    "Full Stack Engineer",
-    "React.js",
+    "Software Engineer",
+    "Frontend Engineer",
+    "Full-Stack Engineer",
+    "React",
     "TypeScript",
+    "Frontend Architecture",
     "Node.js",
-    "NestJS",
-    "Microservices Architecture",
-    "AI-assisted Engineering",
+    "AI Engineering",
   ],
   authors: [{ name: "Aoda Zhang", url: "https://aoda.vercel.app" }],
   openGraph: {
     title: "Aoda Zhang — Full Stack Engineer",
     description:
-      "9+ years of experience in end-to-end software delivery, scalable architecture, and AI-assisted engineering.",
+      "Building thoughtful software across frontend architecture, full-stack systems, and AI engineering.",
     url: "https://aoda.vercel.app",
     siteName: "Aoda Zhang",
     type: "website",
