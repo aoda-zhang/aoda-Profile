@@ -11,7 +11,7 @@ export default function Footer() {
     <footer className="border-t border-[var(--color-border)] mt-16">
       <div className="max-w-3xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-xs text-[var(--color-text-muted)]">
-          © {new Date().getFullYear()} Aoda Zhang · Berlin
+          © {new Date().getFullYear()} Aoda Zhang · Chengdu, China
         </p>
         <div className="flex items-center gap-4">
           {socials.map((s) => (
